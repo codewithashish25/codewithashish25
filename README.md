@@ -87,6 +87,9 @@ I try to explain what each project does, how to run it, and what I learned while
 - **[Obstacle Detecting Robot](https://github.com/codewithashish25/obstacle-detecting-robot)**
   - Arduino-based robot capable of detecting and avoiding obstacles.
 
+- **Mini CNC Plotter**
+  - Designed and built an Arduino-based mini CNC plotter, integrating motors and control logic for automated, precise plotting.
+    
 ### 🔌 Computer Networks & Systems
 
 - **[Inter-Task Communication Mechanism](https://github.com/codewithashish25/Inter-task-communication-mechanism)**
