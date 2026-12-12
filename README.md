@@ -12,7 +12,7 @@ I'm a B.Tech student in Electronics and Computer Engineering (AI & ML), learning
 
 I try to explain what each project does, how to run it, and what I learned while making it.
 
-<h2 align="center">👾 Pac-Man Contribution Graph</h2>
+<h2 align="center">👾</h2>
 
 <p align="center">
   <picture>
