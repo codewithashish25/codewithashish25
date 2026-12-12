@@ -12,6 +12,23 @@ I'm a B.Tech student in Electronics and Computer Engineering (AI & ML), learning
 
 I try to explain what each project does, how to run it, and what I learned while making it.
 
+<h2 align="center">👾 Pac-Man Contribution Graph</h2>
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/codewithashish25/codewithashish25/output/pacman-contribution-graph-dark.svg">
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/codewithashish25/codewithashish25/output/pacman-contribution-graph.svg">
+    <img
+      alt="Pac-Man contribution graph"
+      src="https://raw.githubusercontent.com/codewithashish25/codewithashish25/output/pacman-contribution-graph.svg"
+      width="100%">
+  </picture>
+</p>
+
 
 ## 🛠️ Tech Stack
 
