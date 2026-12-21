@@ -88,3 +88,19 @@ LinkedIn · Email · GitHub
 
 - **[Food Order Management System](https://github.com/codewithashish25/food-order-management-c)**
   - Console-based food ordering and billing application developed using C.
+
+🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=codewithashish25&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" />
+
+</div>
+
+<div align="center">
+
+Building. Learning. Improving. 🚀
+
+<img src="https://komarev.com/ghpvc/?username=codewithashish25&label=Profile%20Views&color=0e7490&style=flat" />
+
+</div>
