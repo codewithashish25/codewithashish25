@@ -1,35 +1,25 @@
-# Hi, I'm Ashish Jaison 👋
+👋 Hi, I'm Ashish Jaison
 
-I'm a B.Tech student in Electronics and Computer Engineering (AI & ML), learning by building software and electronics projects.
+<div align="center">
 
-## Current focus
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,100:0f766e&height=180&section=header&text=Ashish%20Jaison&fontSize=45&fontColor=ffffff&fontAlignY=55" width="100%" />
 
-- Practicing C,C++ and Python
-- Learning Git and GitHub
-- Building Arduino and machine-learning projects
+AI, Machine Learning & Software Development
 
-## How I work
+B.Tech Electronics and Computer Engineering (AI & ML) student at CHRIST University, Bengaluru.
 
-I try to explain what each project does, how to run it, and what I learned while making it.
+I build intelligent applications, computer vision systems and practical software solutions.
 
-<h2 align="center">👾</h2>
+LinkedIn · Email · GitHub
 
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/codewithashish25/codewithashish25/output/pacman-contribution-graph-dark.svg">
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/codewithashish25/codewithashish25/output/pacman-contribution-graph.svg">
-    <img
-      alt="Pac-Man contribution graph"
-      src="https://raw.githubusercontent.com/codewithashish25/codewithashish25/output/pacman-contribution-graph.svg"
-      width="100%">
-  </picture>
-</p>
+</div>
+🐍 Contribution Activity
 
+<div align="center">
 
+<img src="https://raw.githubusercontent.com/codewithashish25/codewithashish25/output/github-contribution-grid-snake-dark.svg" width="100%" />
+
+</div>
 ## 🛠️ Tech Stack
 
 ### Programming Languages
