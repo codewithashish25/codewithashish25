@@ -20,7 +20,7 @@ LinkedIn · Email · GitHub
 <img src="https://raw.githubusercontent.com/codewithashish25/codewithashish25/output/github-contribution-grid-snake-dark.svg" width="100%" />
 
 </div>
-## 🛠️ Tech Stack
+💻 Tech Stack
 
 ### Programming Languages
 ![Python](https://skillicons.dev/icons?i=python)
@@ -45,7 +45,6 @@ LinkedIn · Email · GitHub
 ![Arduino](https://skillicons.dev/icons?i=arduino)
 ![MySQL](https://skillicons.dev/icons?i=mysql)
 ![MongoDB](https://skillicons.dev/icons?i=mongodb)
-![Firebase](https://skillicons.dev/icons?i=firebase)
 ![Linux](https://skillicons.dev/icons?i=linux)
 
 ## 🚀 Projects
